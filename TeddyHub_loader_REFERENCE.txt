@@ -1,6 +1,0 @@
-TeddyHub loader — reference only
-
-Source URL:
-https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/TeddyHub.lua
-
-Note: This file records the source location only. It does not contain or execute the loader. Use Roblox Studio and scripts you own or are authorized to test with.
