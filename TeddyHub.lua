@@ -1,5 +1,13 @@
 -- TeddyHub.lua
--- Safe Roblox Studio starter file.
--- This file does not load third-party exploit code or bypass Roblox protections.
+-- Safe loader template for Roblox Studio.
+-- Place a ModuleScript named TeddyHubModule under this Script.
+-- This does not fetch or execute third-party exploit code.
 
-print("TeddyHub project loaded in Roblox Studio")
+local moduleScript = script:WaitForChild("TeddyHubModule")
+
+local ok, result = pcall(require, moduleScript)
+if not ok then
+    warn("TeddyHub module failed to load:", result)
+else
+    print("TeddyHub module loaded successfully")
+end
